@@ -25,7 +25,7 @@ The desktop engine has no board of its own. Add it as a UCI engine in En Croissa
 - Uses all CPU threads and 256 MB of hash from the start.
 - Runs in the browser with WebAssembly, on several cores where the browser allows it.
 
-The full list is in [CHANGES.md](CHANGES.md).
+Stockfin 2.1 was modified in December 2026, starting from the Stockfish development code of 26 December 2026. It also fixes a startup crash on some virtual machines.
 
 ## Strength
 
